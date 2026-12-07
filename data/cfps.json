@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "topics": {
     "ai": "AI infra",
     "ag": "Agents & MCP",
@@ -11,679 +11,6 @@
     "dev": "Developer tooling"
   },
   "cfps": [
-    {
-      "id": "aws-community-day-lahore-2026",
-      "name": "AWS Community Day Lahore 2026",
-      "topics": [
-        "cn"
-      ],
-      "city": "Lahore",
-      "country": "Pakistan",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "close": "2026-11-30",
-      "url": "https://sessionize.com/aws-community-day-lahore-2026",
-      "added": "2026-11-30"
-    },
-    {
-      "id": "azureday-poland-2027",
-      "name": "AzureDay Poland 2027",
-      "topics": [
-        "cn"
-      ],
-      "city": "Warsaw",
-      "country": "Poland",
-      "start": "2027-03-11",
-      "end": "2027-03-11",
-      "close": "2026-11-30",
-      "url": "https://sessionize.com/azureday-poland-2027",
-      "added": "2026-10-15"
-    },
-    {
-      "id": "civo-navigate-london-2027",
-      "name": "Civo Navigate London 2027",
-      "topics": [
-        "cn"
-      ],
-      "city": "London",
-      "country": "United Kingdom",
-      "start": "2027-09-27",
-      "end": "2027-09-27",
-      "close": "2026-11-30",
-      "url": "https://sessionize.com/civo-navigate-london-2027",
-      "added": "2026-09-28"
-    },
-    {
-      "id": "devfest-cuenca-2026",
-      "name": "DevFest Cuenca 2026",
-      "topics": [
-        "ai",
-        "cn",
-        "dev"
-      ],
-      "city": "Cuenca",
-      "country": "Ecuador",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "close": "2026-11-30",
-      "url": "https://sessionize.com/devfest-cuenca-2026",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "devfest-santa-barbara-2026",
-      "name": "DevFest Santa Bárbara 2026",
-      "topics": [
-        "ai",
-        "cn",
-        "dev"
-      ],
-      "city": "Villanueva",
-      "country": "Honduras",
-      "start": "2026-12-13",
-      "end": "2026-12-13",
-      "close": "2026-11-30",
-      "url": "https://sessionize.com/devfest-santa-barbara-2026",
-      "added": "2026-11-30"
-    },
-    {
-      "id": "devoxx-greece-2027",
-      "name": "Devoxx Greece 2027",
-      "topics": [
-        "dev"
-      ],
-      "city": "Athens",
-      "country": "Greece",
-      "start": "2027-04-15",
-      "end": "2027-04-17",
-      "close": "2026-11-30",
-      "url": "https://dvgr27.cfp.dev/",
-      "added": "2026-10-26"
-    },
-    {
-      "id": "fosdem-2027-ai-plumbers-devroom",
-      "name": "FOSDEM 2027 AI Plumbers devroom",
-      "topics": [
-        "ai",
-        "ag",
-        "oss"
-      ],
-      "city": "Brussels",
-      "country": "Belgium",
-      "start": "2027-01-30",
-      "end": "2027-01-31",
-      "close": "2026-11-30",
-      "url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/A4SSLX7XOBPV2N5EXB2BX6VFTMMB4G4F/",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "fosdem-2027-containers-devroom",
-      "name": "FOSDEM 2027 Containers devroom",
-      "topics": [
-        "cn",
-        "sys"
-      ],
-      "city": "Brussels",
-      "country": "Belgium",
-      "start": "2027-01-30",
-      "end": "2027-01-31",
-      "close": "2026-11-30",
-      "url": "https://discuss.linuxcontainers.org/t/fosdem-2027-containers-devroom-call-for-papers/27476",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "fosdem-2027-distributions-devroom",
-      "name": "FOSDEM 2027 Distributions devroom",
-      "topics": [
-        "sys",
-        "oss"
-      ],
-      "city": "Brussels",
-      "country": "Belgium",
-      "start": "2027-01-30",
-      "end": "2027-01-31",
-      "close": "2026-11-30",
-      "url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/thread/HW5GYZP64RNX7PPBKHVARSMIK6C42MNQ/",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "fosdem-2027-go-devroom",
-      "name": "FOSDEM 2027 Go devroom",
-      "topics": [
-        "dev",
-        "cn"
-      ],
-      "city": "Brussels",
-      "country": "Belgium",
-      "start": "2027-01-30",
-      "end": "2027-01-31",
-      "close": "2026-11-30",
-      "url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/thread/JM3JBC64FTN7DK4PVI3HRMO57EMVTPQF/",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "fosdem-2027-network-devroom",
-      "name": "FOSDEM 2027 Network devroom",
-      "topics": [
-        "sys",
-        "cn"
-      ],
-      "city": "Brussels",
-      "country": "Belgium",
-      "start": "2027-01-30",
-      "end": "2027-01-31",
-      "close": "2026-11-30",
-      "url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/ZEPJJRRSM5CKNJR7GY5CTVBM7ME4GY3F/",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "fosdem-2027-storage-devroom",
-      "name": "FOSDEM 2027 Software Defined Storage devroom",
-      "topics": [
-        "db",
-        "sys",
-        "cn"
-      ],
-      "city": "Brussels",
-      "country": "Belgium",
-      "start": "2027-01-30",
-      "end": "2027-01-31",
-      "close": "2026-11-30",
-      "url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/5X6ZIK3QKGCKR5PUOUBKYYEL7VAIYBTL/",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "fossapalooza-2027",
-      "name": "FOSSapalooza 2027",
-      "topics": [
-        "oss",
-        "dev"
-      ],
-      "city": "Brussels",
-      "country": "Belgium",
-      "start": "2027-01-29",
-      "end": "2027-01-29",
-      "close": "2026-11-30",
-      "url": "https://pretalx.com/fossapalooza-2027/cfp",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "fossasia-pgday-2027",
-      "name": "FOSSASIA PGDay 2027",
-      "topics": [
-        "db",
-        "oss"
-      ],
-      "city": "Bangkok",
-      "country": "Thailand",
-      "start": "2027-03-09",
-      "end": "2027-03-09",
-      "close": "2026-11-30",
-      "url": "https://eventyay.com/fossasia/pgday2027/cfp",
-      "added": "2026-10-12"
-    },
-    {
-      "id": "fossasia-summit-2027",
-      "name": "FOSSASIA Summit 2027",
-      "topics": [
-        "oss",
-        "ai"
-      ],
-      "city": "Bangkok",
-      "country": "Thailand",
-      "start": "2027-03-07",
-      "end": "2027-03-09",
-      "close": "2026-11-30",
-      "url": "https://eventyay.com/fossasia/summit2027/cfp",
-      "added": "2026-10-05"
-    },
-    {
-      "id": "neocloudcon-europe-2027",
-      "name": "NeoCloudCon Europe 2027 (CNCF-hosted co-located event at KubeCon EU, the only one still open)",
-      "topics": [
-        "ai",
-        "cn"
-      ],
-      "city": "Barcelona",
-      "country": "Spain",
-      "start": "2027-03-15",
-      "end": "2027-03-15",
-      "close": "2026-11-30",
-      "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/cfp-colocated-events/",
-      "added": "2026-11-02"
-    },
-    {
-      "id": "tokioconf-2027",
-      "name": "TokioConf 2027 (async Rust)",
-      "topics": [
-        "sys",
-        "dev"
-      ],
-      "city": "Portland",
-      "country": "United States",
-      "start": "2027-04-26",
-      "end": "2027-04-27",
-      "close": "2026-11-30",
-      "url": "https://sessionize.com/tokioconf-2027",
-      "added": "2026-10-15"
-    },
-    {
-      "id": "fosdem-2027-dns-devroom",
-      "name": "FOSDEM 2027 DNS devroom",
-      "topics": [
-        "sys",
-        "sre"
-      ],
-      "city": "Brussels",
-      "country": "Belgium",
-      "start": "2027-01-30",
-      "end": "2027-01-31",
-      "close": "2026-12-01",
-      "url": "https://blog.powerdns.com/fosdem-2027-dns-devroom-call-for-presentations",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "fosdem-2027-image-based-linux-devroom",
-      "name": "FOSDEM 2027 Image-Based Linux and Boot Integrity devroom",
-      "topics": [
-        "sys"
-      ],
-      "city": "Brussels",
-      "country": "Belgium",
-      "start": "2027-01-30",
-      "end": "2027-01-31",
-      "close": "2026-12-01",
-      "url": "https://uapi-group.org/conferences/conferences/2027-01-30__fosdem-devroom/",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "fosdem-2027-nix-and-nixos-devroom",
-      "name": "FOSDEM 2027 Nix and NixOS devroom",
-      "topics": [
-        "dev",
-        "sys"
-      ],
-      "city": "Brussels",
-      "country": "Belgium",
-      "start": "2027-01-30",
-      "end": "2027-01-31",
-      "close": "2026-12-01",
-      "url": "https://discourse.nixos.org/t/call-for-participation-nix-and-nixos-devroom-fosdem-2027/80916",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "fosdem-2027-package-mgmt-devroom",
-      "name": "FOSDEM 2027 Package Management devroom",
-      "topics": [
-        "dev",
-        "oss"
-      ],
-      "city": "Brussels",
-      "country": "Belgium",
-      "start": "2027-01-31",
-      "end": "2027-01-31",
-      "close": "2026-12-01",
-      "url": "https://nesbitt.io/2026/10/26/package-management-devroom-at-fosdem-2027-call-for-participation.html",
-      "added": "2026-10-26"
-    },
-    {
-      "id": "fosdem-2027-security-devroom",
-      "name": "FOSDEM 2027 Security devroom",
-      "topics": [
-        "oss",
-        "dev"
-      ],
-      "city": "Brussels",
-      "country": "Belgium",
-      "start": "2027-01-30",
-      "end": "2027-01-31",
-      "close": "2026-12-01",
-      "url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/message/RU2KRJHGYVJLT6W6XLUR3S4OW35FQXOK/",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "fosdem-2027-testing-cd-devroom",
-      "name": "FOSDEM 2027 Testing and Continuous Delivery devroom",
-      "topics": [
-        "dev",
-        "sre"
-      ],
-      "city": "Brussels",
-      "country": "Belgium",
-      "start": "2027-01-30",
-      "end": "2027-01-31",
-      "close": "2026-12-01",
-      "url": "https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/thread/Q7ASYI2PMOXKYZEOOBABNYP7WS2CDYTG/",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "fosdem-pgday-2027",
-      "name": "FOSDEM PGDay 2027",
-      "topics": [
-        "db",
-        "oss"
-      ],
-      "city": "Brussels",
-      "country": "Belgium",
-      "start": "2027-01-28",
-      "end": "2027-01-29",
-      "close": "2026-12-01",
-      "url": "https://2027.fosdempgday.org/callforpapers/",
-      "added": "2026-10-26"
-    },
-    {
-      "id": "maintainer-summit-eu-2027",
-      "name": "Maintainer Summit: KubeCon + CloudNativeCon Europe 2027",
-      "topics": [
-        "cn",
-        "oss"
-      ],
-      "city": "Barcelona",
-      "country": "Spain",
-      "start": "2027-03-14",
-      "end": "2027-03-14",
-      "close": "2026-12-01",
-      "url": "https://sessionize.com/maintainer-summit-eu-2027",
-      "added": "2026-09-28"
-    },
-    {
-      "id": "seaql-2027",
-      "name": "SeaQL 2027",
-      "topics": [
-        "db"
-      ],
-      "city": "Ouddorp",
-      "country": "Netherlands",
-      "start": "2027-04-15",
-      "end": "2027-04-16",
-      "close": "2026-12-01",
-      "url": "https://sessionize.com/seaql-2027",
-      "added": "2026-09-14"
-    },
-    {
-      "id": "usenix-osdi-27",
-      "name": "USENIX OSDI 27",
-      "topics": [
-        "sys",
-        "ai"
-      ],
-      "city": "Baltimore",
-      "country": "United States",
-      "start": "2027-07-07",
-      "end": "2027-07-09",
-      "close": "2026-12-01",
-      "url": "https://usenix.org/conference/osdi27/call-for-papers",
-      "added": "2026-09-02"
-    },
-    {
-      "id": "voxxed-days-amsterdam-2027",
-      "name": "Voxxed Days Amsterdam 2027",
-      "topics": [
-        "dev",
-        "ai"
-      ],
-      "city": "Amsterdam",
-      "country": "Netherlands",
-      "start": "2027-03-31",
-      "end": "2027-04-01",
-      "close": "2026-12-01",
-      "url": "https://vdams27.cfp.dev",
-      "added": "2026-10-12"
-    },
-    {
-      "id": "fosdem-2027-cra-devroom",
-      "name": "FOSDEM 2027 Beyond the CRA devroom",
-      "topics": [
-        "oss",
-        "dev"
-      ],
-      "city": "Brussels",
-      "country": "Belgium",
-      "start": "2027-01-30",
-      "end": "2027-01-31",
-      "close": "2026-12-02",
-      "url": "https://openssf.org/event/fosdem-2027-beyond-the-cra-building-secure-and-resilient-open-source/",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "fosdem-2027-observability-devroom",
-      "name": "FOSDEM 2027 Monitoring and Observability devroom",
-      "topics": [
-        "sre",
-        "cn"
-      ],
-      "city": "Brussels",
-      "country": "Belgium",
-      "start": "2027-01-30",
-      "end": "2027-01-31",
-      "close": "2026-12-02",
-      "url": "https://docs.google.com/document/d/1bjIIUeA6gTdC0dRwdzGe0S6R1dSA3JwfwrUXV6BVHYg/edit?tab=t.0#heading=h.dm1sd8uel8zz",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "fosdem-2027-local-first-devroom",
-      "name": "FOSDEM 2027 Local-First, Sync Engines and CRDTs devroom",
-      "topics": [
-        "db",
-        "oss"
-      ],
-      "city": "Brussels",
-      "country": "Belgium",
-      "start": "2027-01-31",
-      "end": "2027-01-31",
-      "close": "2026-12-03",
-      "url": "https://mailwal.com/n/nextgraph-newsletter/1960-local-first-devroom-at-fosdem-27-is-on-cfp-is-no",
-      "added": "2026-10-26"
-    },
-    {
-      "id": "middleware-2027",
-      "name": "ACM Middleware 2027 (winter cycle)",
-      "topics": [
-        "sys",
-        "cn"
-      ],
-      "city": "Kyoto",
-      "country": "Japan",
-      "start": "2027-12-13",
-      "end": "2027-12-17",
-      "close": "2026-12-04",
-      "url": "https://middleware-conf.github.io/2027/call-for-papers/",
-      "added": "2026-10-12"
-    },
-    {
-      "id": "ai-context-new-york-2027",
-      "name": "AI Context New York 2027",
-      "topics": [
-        "ai",
-        "ag",
-        "cn"
-      ],
-      "city": "New York",
-      "country": "United States",
-      "start": "2027-03-16",
-      "end": "2027-03-17",
-      "close": "2026-12-04",
-      "url": "https://sessionize.com/ai-context-ny-co",
-      "added": "2026-09-28"
-    },
-    {
-      "id": "kotlinconf-2027",
-      "name": "KotlinConf 2027",
-      "topics": [
-        "dev"
-      ],
-      "city": "Kraków",
-      "country": "Poland",
-      "start": "2027-04-21",
-      "end": "2027-04-23",
-      "close": "2026-12-04",
-      "url": "https://sessionize.com/kotlinconf-2027",
-      "added": "2026-11-30"
-    },
-    {
-      "id": "rubyconf-au-2027",
-      "name": "RubyConf AU 2027",
-      "topics": [
-        "dev",
-        "oss"
-      ],
-      "city": "Melbourne",
-      "country": "Australia",
-      "start": "2027-03-18",
-      "end": "2027-03-19",
-      "close": "2026-12-04",
-      "url": "https://sessionize.com/rubyconf-au-2027",
-      "added": "2026-11-02"
-    },
-    {
-      "id": "autoresearch-berlin-2027",
-      "name": "Autoresearch Berlin Conference (Data on Autopilot)",
-      "topics": [
-        "ai",
-        "ag",
-        "db"
-      ],
-      "city": "Berlin",
-      "country": "Germany",
-      "start": "2027-02-19",
-      "end": "2027-02-19",
-      "close": "2026-12-05",
-      "url": "https://pretalx.com/autoresearch-berlin-2027/cfp",
-      "added": "2026-10-26"
-    },
-    {
-      "id": "devfest-pune-2026",
-      "name": "DevFest Pune 2026",
-      "topics": [
-        "ai",
-        "cn",
-        "dev"
-      ],
-      "city": "Pune",
-      "country": "India",
-      "start": "2026-12-13",
-      "end": "2026-12-13",
-      "close": "2026-12-05",
-      "url": "https://sessionize.com/devfest-pune-2026",
-      "added": "2026-11-30"
-    },
-    {
-      "id": "fosdem-2027-kernel-devroom",
-      "name": "FOSDEM 2027 Kernel devroom",
-      "topics": [
-        "sys"
-      ],
-      "city": "Brussels",
-      "country": "Belgium",
-      "start": "2027-01-30",
-      "end": "2027-01-31",
-      "close": "2026-12-05",
-      "url": "https://uapi-group.org/conferences/conferences/2027-01-30_fosdem-kernel-devroom/",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "mysql-belgian-days-2027",
-      "name": "MySQL Belgian Days 2027",
-      "topics": [
-        "db",
-        "oss"
-      ],
-      "city": "Brussels",
-      "country": "Belgium",
-      "start": "2027-01-28",
-      "end": "2027-01-29",
-      "close": "2026-12-05",
-      "url": "https://sessionize.com/mysql-belgian-days-2027/",
-      "added": "2026-10-26"
-    },
-    {
-      "id": "pune-devcon-2026",
-      "name": "Pune DevCon 2026",
-      "topics": [
-        "dev"
-      ],
-      "city": "Pune",
-      "country": "India",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "close": "2026-12-05",
-      "url": "https://sessionize.com/pune-devcon-2026",
-      "added": "2026-11-02"
-    },
-    {
-      "id": "aswf-open-source-forum-2027",
-      "name": "ASWF Open Source Forum 2027",
-      "topics": [
-        "oss"
-      ],
-      "city": "Los Angeles",
-      "country": "United States",
-      "start": "2027-02-18",
-      "end": "2027-02-18",
-      "close": "2026-12-06",
-      "url": "https://sessionize.com/open-source-forum-2027",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "devfest-machala-2026",
-      "name": "DevFest Machala 2026",
-      "topics": [
-        "ai",
-        "cn",
-        "dev"
-      ],
-      "city": "Machala",
-      "country": "Ecuador",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "close": "2026-12-06",
-      "url": "https://sessionize.com/devfest-machala-2026",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "fosdem-2027-bsd-devroom",
-      "name": "FOSDEM 2027 BSD, illumos, bhyve, OpenZFS devroom",
-      "topics": [
-        "sys"
-      ],
-      "city": "Brussels",
-      "country": "Belgium",
-      "start": "2027-01-30",
-      "end": "2027-01-31",
-      "close": "2026-12-06",
-      "url": "https://people.freebsd.org/~rodrigo/fosdem27/",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "isca-2027-industry",
-      "name": "ISCA 2027 Industry Track",
-      "topics": [
-        "ai",
-        "sys"
-      ],
-      "city": "Atlanta",
-      "country": "United States",
-      "start": "2027-06-05",
-      "end": "2027-06-09",
-      "close": "2026-12-06",
-      "url": "https://iscaconf.org/isca2027/submit/callforpapers.php",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "ocx-2027",
-      "name": "Open Community Experience (OCX) 2027",
-      "topics": [
-        "oss",
-        "dev",
-        "cn"
-      ],
-      "city": "Brussels",
-      "country": "Belgium",
-      "start": "2027-04-13",
-      "end": "2027-04-15",
-      "close": "2026-12-06",
-      "url": "https://ocxconf.org/call-for-proposals/",
-      "added": "2026-10-26"
-    },
     {
       "id": "code-compliance-fosdem-2027",
       "name": "Code & Compliance 2027, FOSDEM Edition",
@@ -745,6 +72,50 @@
       "added": "2026-11-23"
     },
     {
+      "id": "aswf-open-source-forum-2027",
+      "name": "ASWF Open Source Forum 2027",
+      "topics": [
+        "oss"
+      ],
+      "city": "Los Angeles",
+      "country": "United States",
+      "start": "2027-02-18",
+      "end": "2027-02-18",
+      "close": "2026-12-10",
+      "url": "https://sessionize.com/open-source-forum-2027",
+      "added": "2026-11-16"
+    },
+    {
+      "id": "devfest-pune-2026",
+      "name": "DevFest Pune 2026",
+      "topics": [
+        "ai",
+        "cn",
+        "dev"
+      ],
+      "city": "Pune",
+      "country": "India",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "close": "2026-12-10",
+      "url": "https://sessionize.com/devfest-pune-2026",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "pune-devcon-2026",
+      "name": "Pune DevCon 2026",
+      "topics": [
+        "dev"
+      ],
+      "city": "Pune",
+      "country": "India",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "close": "2026-12-10",
+      "url": "https://sessionize.com/pune-devcon-2026",
+      "added": "2026-11-02"
+    },
+    {
       "id": "data-summit-boston-2027",
       "name": "Data Summit 2027 (DBTA)",
       "topics": [
@@ -775,20 +146,6 @@
       "added": "2026-10-26"
     },
     {
-      "id": "dataminds-saturday-2027",
-      "name": "dataMinds Saturday 2027",
-      "topics": [
-        "db"
-      ],
-      "city": "Mechelen",
-      "country": "Belgium",
-      "start": "2027-02-27",
-      "end": "2027-02-27",
-      "close": "2026-12-13",
-      "url": "https://sessionize.com/dataminds-saturday-2027",
-      "added": "2026-11-02"
-    },
-    {
       "id": "incontro-devops-italia-2027",
       "name": "Incontro DevOps Italia 2027",
       "topics": [
@@ -804,6 +161,35 @@
       "added": "2026-09-08"
     },
     {
+      "id": "infraiday-pordenone-2027",
+      "name": "InfrAIday 2027 Pordenone",
+      "topics": [
+        "cn",
+        "ai"
+      ],
+      "city": "Pordenone",
+      "country": "Italy",
+      "start": "2027-02-26",
+      "end": "2027-02-26",
+      "close": "2026-12-13",
+      "url": "https://sessionize.com/infraiday2027pn",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "dataminds-saturday-2027",
+      "name": "dataMinds Saturday 2027",
+      "topics": [
+        "db"
+      ],
+      "city": "Mechelen",
+      "country": "Belgium",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "close": "2026-12-13",
+      "url": "https://sessionize.com/dataminds-saturday-2027",
+      "added": "2026-11-02"
+    },
+    {
       "id": "budapest-data-ai-forum-2027",
       "name": "Budapest Data+AI Forum 2027",
       "topics": [
@@ -817,6 +203,21 @@
       "close": "2026-12-15",
       "url": "https://sessionize.com/budapestdai27",
       "added": "2026-11-30"
+    },
+    {
+      "id": "devfest-patna-2026",
+      "name": "DevFest Patna 2026",
+      "topics": [
+        "dev",
+        "ai"
+      ],
+      "city": "Patna",
+      "country": "India",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "close": "2026-12-15",
+      "url": "https://sessionize.com/devfest-26-patna",
+      "added": "2026-12-07"
     },
     {
       "id": "elixirconf-eu-2027",
@@ -922,6 +323,21 @@
       "added": "2026-10-26"
     },
     {
+      "id": "devfest-udaipur-2026",
+      "name": "DevFest Udaipur 2026",
+      "topics": [
+        "dev",
+        "ai"
+      ],
+      "city": "Udaipur",
+      "country": "India",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "close": "2026-12-22",
+      "url": "https://sessionize.com/devfest-udaipur-2026",
+      "added": "2026-12-07"
+    },
+    {
       "id": "nebraska-code-2027",
       "name": "Nebraska.Code() 2027",
       "topics": [
@@ -997,19 +413,18 @@
       "added": "2026-10-05"
     },
     {
-      "id": "devopsdays-zurich-2027",
-      "name": "devopsdays Zurich 2027",
+      "id": "sqlday-2027",
+      "name": "SQLDay 2027",
       "topics": [
-        "sre",
-        "cn"
+        "db"
       ],
-      "city": "Winterthur",
-      "country": "Switzerland",
-      "start": "2027-04-14",
-      "end": "2027-04-15",
+      "city": "Wrocław",
+      "country": "Poland",
+      "start": "2027-05-10",
+      "end": "2027-05-12",
       "close": "2026-12-31",
-      "url": "https://sessionize.com/devopsdays-zurich-2027",
-      "added": "2026-10-05"
+      "url": "https://sessionize.com/sqlday-2027",
+      "added": "2026-09-28"
     },
     {
       "id": "social-developers-conf-2027",
@@ -1026,18 +441,19 @@
       "added": "2026-11-30"
     },
     {
-      "id": "sqlday-2027",
-      "name": "SQLDay 2027",
+      "id": "devopsdays-zurich-2027",
+      "name": "devopsdays Zurich 2027",
       "topics": [
-        "db"
+        "sre",
+        "cn"
       ],
-      "city": "Wrocław",
-      "country": "Poland",
-      "start": "2027-05-10",
-      "end": "2027-05-12",
+      "city": "Winterthur",
+      "country": "Switzerland",
+      "start": "2027-04-14",
+      "end": "2027-04-15",
       "close": "2026-12-31",
-      "url": "https://sessionize.com/sqlday-2027",
-      "added": "2026-09-28"
+      "url": "https://sessionize.com/devopsdays-zurich-2027",
+      "added": "2026-10-05"
     },
     {
       "id": "devopsdays-raleigh",
@@ -1053,6 +469,36 @@
       "close": "2027-01-01",
       "url": "https://devopsdays.org/events/2027-raleigh/propose",
       "added": "2026-09-02"
+    },
+    {
+      "id": "cloud-native-rejekts-eu-2027",
+      "name": "Cloud Native Rejekts EU 2027",
+      "topics": [
+        "cn",
+        "oss"
+      ],
+      "city": "Barcelona",
+      "country": "Spain",
+      "start": "2027-03-13",
+      "end": "2027-03-14",
+      "close": "2027-01-03",
+      "url": "https://sessionize.com/cloud-native-rejekts-eu-2027",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "posette-2027",
+      "name": "POSETTE: An Event for Postgres 2027",
+      "topics": [
+        "db",
+        "oss"
+      ],
+      "city": "Online",
+      "country": "Online",
+      "start": "2027-03-30",
+      "end": "2027-03-31",
+      "close": "2027-01-03",
+      "url": "https://sessionize.com/posette2027",
+      "added": "2026-12-07"
     },
     {
       "id": "opensearchcon-europe-2027",
@@ -1145,21 +591,6 @@
       "added": "2026-11-16"
     },
     {
-      "id": "dxday-2027-ai-edition",
-      "name": "dxday 2027 AI Edition",
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "city": "Bologna",
-      "country": "Italy",
-      "start": "2027-04-12",
-      "end": "2027-04-12",
-      "close": "2027-01-10",
-      "url": "https://sessionize.com/dxday-2027-AI-edition",
-      "added": "2026-09-14"
-    },
-    {
       "id": "iceberg-summit-2027",
       "name": "Iceberg Summit 2027",
       "topics": [
@@ -1173,6 +604,35 @@
       "close": "2027-01-10",
       "url": "https://sessionize.com/iceberg-summit-2027",
       "added": "2026-11-16"
+    },
+    {
+      "id": "infinite-ai-conference-2027",
+      "name": "Infinite AI Conference 2027",
+      "topics": [
+        "ag",
+        "dev"
+      ],
+      "city": "Mannheim",
+      "country": "Germany",
+      "start": "2027-06-28",
+      "end": "2027-06-30",
+      "close": "2027-01-10",
+      "url": "https://sessionize.com/IAIC-2027",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "new-stars-of-data-11",
+      "name": "New Stars of Data #11",
+      "topics": [
+        "db"
+      ],
+      "city": "Online",
+      "country": "Online",
+      "start": "2027-06-04",
+      "end": "2027-06-04",
+      "close": "2027-01-10",
+      "url": "https://sessionize.com/new-stars-of-data-11",
+      "added": "2026-12-07"
     },
     {
       "id": "open-nexus-china-2027",
@@ -1192,19 +652,19 @@
       "added": "2026-11-23"
     },
     {
-      "id": "pgday-paris-2027",
-      "name": "pgDay Paris 2027",
+      "id": "pytorch-conf-eu-2027",
+      "name": "PyTorch Conference Europe 2027 (sessions)",
       "topics": [
-        "db",
+        "ai",
         "oss"
       ],
-      "city": "Paris",
-      "country": "France",
-      "start": "2027-03-18",
-      "end": "2027-03-18",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "start": "2027-04-08",
+      "end": "2027-04-09",
       "close": "2027-01-10",
-      "url": "https://www.postgresql.org/about/news/pgday-paris-2027-a-postgresql-rendezvous-in-paris-3455/",
-      "added": "2026-11-30"
+      "url": "https://events.linuxfoundation.org/pytorch-conference-europe/program/cfp/",
+      "added": "2026-12-07"
     },
     {
       "id": "rustweek-2027",
@@ -1222,6 +682,21 @@
       "added": "2026-10-05"
     },
     {
+      "id": "salon-data-ia-lyon-2027",
+      "name": "Salon Data & IA Lyon 2027",
+      "topics": [
+        "db",
+        "ai"
+      ],
+      "city": "Lyon",
+      "country": "France",
+      "start": "2027-04-01",
+      "end": "2027-04-01",
+      "close": "2027-01-10",
+      "url": "https://sessionize.com/salon-data-lyon-2027",
+      "added": "2026-12-07"
+    },
+    {
       "id": "wintertech-2027",
       "name": "WinterTech 2027",
       "topics": [
@@ -1233,6 +708,36 @@
       "end": "2027-02-20",
       "close": "2027-01-10",
       "url": "https://sessionize.com/wintertech-27",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "dxday-2027-ai-edition",
+      "name": "dxday 2027 AI Edition",
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "city": "Bologna",
+      "country": "Italy",
+      "start": "2027-04-12",
+      "end": "2027-04-12",
+      "close": "2027-01-10",
+      "url": "https://sessionize.com/dxday-2027-AI-edition",
+      "added": "2026-09-14"
+    },
+    {
+      "id": "pgday-paris-2027",
+      "name": "pgDay Paris 2027",
+      "topics": [
+        "db",
+        "oss"
+      ],
+      "city": "Paris",
+      "country": "France",
+      "start": "2027-03-18",
+      "end": "2027-03-18",
+      "close": "2027-01-10",
+      "url": "https://www.postgresql.org/about/news/pgday-paris-2027-a-postgresql-rendezvous-in-paris-3455/",
       "added": "2026-11-30"
     },
     {
@@ -1523,18 +1028,34 @@
       "added": "2026-11-16"
     },
     {
-      "id": "conf42-ml-2027",
-      "name": "Conf42 Machine Learning 2027",
+      "id": "conf42-softwarefactory-2027",
+      "name": "Conf42 Software Factory 2027",
       "topics": [
-        "ai"
+        "dev",
+        "ag"
       ],
       "city": "Online",
       "country": "Online",
       "start": "2027-02-18",
       "end": "2027-02-18",
       "close": "2027-01-21",
-      "url": "https://cfp.ninja/e/conf42-ml-2027",
-      "added": "2026-09-21"
+      "url": "https://cfp.ninja/e/conf42-softwarefactory-2027",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "makeit-ai-2027",
+      "name": "MakeIT AI 2027",
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "city": "Portorož",
+      "country": "Slovenia",
+      "start": "2027-05-24",
+      "end": "2027-05-26",
+      "close": "2027-01-22",
+      "url": "https://sessionize.com/makeit-ai-jcon-2027",
+      "added": "2026-12-07"
     },
     {
       "id": "platmosphere-2027",
@@ -1568,6 +1089,21 @@
       "added": "2026-10-12"
     },
     {
+      "id": "platformday-nyc-2027-q1",
+      "name": "PLATFORMday NYC 2027 Q1",
+      "topics": [
+        "cn",
+        "dev"
+      ],
+      "city": "New York",
+      "country": "United States",
+      "start": "2027-02-25",
+      "end": "2027-02-25",
+      "close": "2027-01-28",
+      "url": "https://cfp.ninja/e/platformday-2027-nyc-q1",
+      "added": "2026-12-07"
+    },
+    {
       "id": "ai-in-production-2027",
       "name": "AI in Production 2027",
       "topics": [
@@ -1581,6 +1117,20 @@
       "close": "2027-01-29",
       "url": "https://ai-in-production.jumpingrivers.com/",
       "added": "2026-10-12"
+    },
+    {
+      "id": "sreday-nyc-2027-q1",
+      "name": "SREday NYC 2027 Q1",
+      "topics": [
+        "sre"
+      ],
+      "city": "New York",
+      "country": "United States",
+      "start": "2027-02-26",
+      "end": "2027-02-26",
+      "close": "2027-01-29",
+      "url": "https://cfp.ninja/e/sreday-2027-nyc-q1",
+      "added": "2026-12-07"
     },
     {
       "id": "melbourne-data-saturday-2027",
@@ -1611,18 +1161,19 @@
       "added": "2026-11-23"
     },
     {
-      "id": "azure-bootcamp-switzerland-2027",
-      "name": "Azure Bootcamp Switzerland 2027",
+      "id": "azure-ai-connect-2027",
+      "name": "Azure AI Connect 2027",
       "topics": [
-        "cn"
+        "ai",
+        "ag"
       ],
-      "city": "Bern",
-      "country": "Switzerland",
-      "start": "2027-06-10",
-      "end": "2027-06-10",
+      "city": "Online",
+      "country": "Online",
+      "start": "2027-03-02",
+      "end": "2027-03-05",
       "close": "2027-01-31",
-      "url": "https://sessionize.com/azure-bootcamp-switzerland-2027",
-      "added": "2026-11-30"
+      "url": "https://sessionize.com/azure-ai-connect-2027",
+      "added": "2026-12-07"
     },
     {
       "id": "coderioja-2027",
@@ -1637,6 +1188,35 @@
       "close": "2027-01-31",
       "url": "https://sessionize.com/coderioja-2027",
       "added": "2026-11-02"
+    },
+    {
+      "id": "data-conference-switzerland-2027",
+      "name": "Data Conference Switzerland 2027",
+      "topics": [
+        "db",
+        "ai"
+      ],
+      "city": "Zurich",
+      "country": "Switzerland",
+      "start": "2027-05-21",
+      "end": "2027-05-21",
+      "close": "2027-01-31",
+      "url": "https://sessionize.com/data-conference-switzerland-2027",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "data-ceili-2027",
+      "name": "Data Céilí 2027",
+      "topics": [
+        "db"
+      ],
+      "city": "Dublin",
+      "country": "Ireland",
+      "start": "2027-06-17",
+      "end": "2027-06-18",
+      "close": "2027-01-31",
+      "url": "https://sessionize.com/data-ceili-2027",
+      "added": "2026-12-07"
     },
     {
       "id": "data-point-prague-2027",
@@ -1683,21 +1263,6 @@
       "added": "2026-11-30"
     },
     {
-      "id": "devopsdays-nashville-2027",
-      "name": "devopsdays Nashville 2027",
-      "topics": [
-        "sre",
-        "cn"
-      ],
-      "city": "Murfreesboro",
-      "country": "United States",
-      "start": "2027-05-20",
-      "end": "2027-05-21",
-      "close": "2027-01-31",
-      "url": "https://sessionize.com/devopsdays-nashville-2027",
-      "added": "2026-09-08"
-    },
-    {
       "id": "devpulse-8",
       "name": "DevPulse #8",
       "topics": [
@@ -1710,6 +1275,20 @@
       "close": "2027-01-31",
       "url": "https://sessionize.com/devpulse-8",
       "added": "2026-11-02"
+    },
+    {
+      "id": "global-ai-bootcamp-valencia-2027",
+      "name": "Global AI Bootcamp 2027 Valencia",
+      "topics": [
+        "ai"
+      ],
+      "city": "Valencia",
+      "country": "Spain",
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "close": "2027-01-31",
+      "url": "https://sessionize.com/global-ai-bootcamp-2027-valencia",
+      "added": "2026-12-07"
     },
     {
       "id": "kcd-bangkok-2027",
@@ -1785,6 +1364,35 @@
       "added": "2026-10-12"
     },
     {
+      "id": "sant-jordi-data-fest-2027",
+      "name": "Sant Jordi Data Fest 2027",
+      "topics": [
+        "db"
+      ],
+      "city": "Barcelona",
+      "country": "Spain",
+      "start": "2027-04-24",
+      "end": "2027-04-24",
+      "close": "2027-01-31",
+      "url": "https://sessionize.com/sant-jordi-data-fest-2027",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "devopsdays-nashville-2027",
+      "name": "devopsdays Nashville 2027",
+      "topics": [
+        "sre",
+        "cn"
+      ],
+      "city": "Murfreesboro",
+      "country": "United States",
+      "start": "2027-05-20",
+      "end": "2027-05-21",
+      "close": "2027-01-31",
+      "url": "https://sessionize.com/devopsdays-nashville-2027",
+      "added": "2026-09-08"
+    },
+    {
       "id": "hotos-2027",
       "name": "HotOS XXI (2027)",
       "topics": [
@@ -1844,6 +1452,21 @@
       "added": "2026-11-30"
     },
     {
+      "id": "pytorch-conf-eu-2027-posters",
+      "name": "PyTorch Conference Europe 2027 (posters)",
+      "topics": [
+        "ai",
+        "oss"
+      ],
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "start": "2027-04-08",
+      "end": "2027-04-09",
+      "close": "2027-02-07",
+      "url": "https://sessionize.com/pytorch-conference-europe-2027-posters",
+      "added": "2026-12-07"
+    },
+    {
       "id": "devopsdays-geneva-2027",
       "name": "devopsdays Geneva 2027",
       "topics": [
@@ -1857,6 +1480,36 @@
       "close": "2027-02-07",
       "url": "https://devopsdays.org/events/2027-geneva/propose",
       "added": "2026-09-14"
+    },
+    {
+      "id": "cloud-native-days-romania-2027",
+      "name": "Cloud Native Days Romania 2027",
+      "topics": [
+        "cn"
+      ],
+      "city": "Bucharest",
+      "country": "Romania",
+      "start": "2027-05-24",
+      "end": "2027-05-25",
+      "close": "2027-02-15",
+      "url": "https://sessionize.com/cloud-native-days-romania-2027",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "containerdays-ai-context-warsaw",
+      "name": "ContainerDays + AI Context Warsaw 2027",
+      "topics": [
+        "cn",
+        "ag",
+        "ai"
+      ],
+      "city": "Warsaw",
+      "country": "Poland",
+      "start": "2027-06-10",
+      "end": "2027-06-10",
+      "close": "2027-02-15",
+      "url": "https://sessionize.com/containerdays-ai-context-warsaw-2027",
+      "added": "2026-12-07"
     },
     {
       "id": "foss-north-2027",
@@ -1917,6 +1570,49 @@
       "close": "2027-02-18",
       "url": "https://cfp.ninja/e/sreday-2027-london-q1",
       "added": "2026-10-15"
+    },
+    {
+      "id": "umedev-2027",
+      "name": "Umedev 2027",
+      "topics": [
+        "dev"
+      ],
+      "city": "Umeå",
+      "country": "Sweden",
+      "start": "2027-03-18",
+      "end": "2027-03-18",
+      "close": "2027-02-20",
+      "url": "https://sessionize.com/umedev-2027",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "dpe-summit-2027",
+      "name": "DPE Summit 2027 (Developer Productivity Engineering)",
+      "topics": [
+        "dev",
+        "ag"
+      ],
+      "city": "San Francisco",
+      "country": "United States",
+      "start": "2027-08-17",
+      "end": "2027-08-18",
+      "close": "2027-02-26",
+      "url": "https://sessionize.com/dpesummit2027",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "azure-bootcamp-switzerland-2027",
+      "name": "Azure Bootcamp Switzerland 2027",
+      "topics": [
+        "cn"
+      ],
+      "city": "Bern",
+      "country": "Switzerland",
+      "start": "2027-06-10",
+      "end": "2027-06-10",
+      "close": "2027-02-28",
+      "url": "https://sessionize.com/azure-bootcamp-switzerland-2027",
+      "added": "2026-11-30"
     },
     {
       "id": "cloud-native-summit-munich-2027",
@@ -1990,6 +1686,21 @@
       "added": "2026-09-14"
     },
     {
+      "id": "devopsdays-tokyo-2027",
+      "name": "devopsdays Tokyo 2027",
+      "topics": [
+        "sre",
+        "dev"
+      ],
+      "city": "Tokyo",
+      "country": "Japan",
+      "start": "2027-04-13",
+      "end": "2027-04-14",
+      "close": "2027-03-01",
+      "url": "https://devopsdays.org/events/2027-tokyo/propose",
+      "added": "2026-12-07"
+    },
+    {
       "id": "percona-live-bay-area-2027",
       "name": "Percona Live Bay Area 2027",
       "topics": [
@@ -2019,18 +1730,19 @@
       "added": "2026-09-14"
     },
     {
-      "id": "conf42-cloud-2027",
-      "name": "Conf42 Cloud Native 2027",
+      "id": "conf42-iac-2027",
+      "name": "Conf42 Infrastructure as Code 2027",
       "topics": [
-        "cn"
+        "cn",
+        "sre"
       ],
       "city": "Online",
       "country": "Online",
       "start": "2027-04-08",
       "end": "2027-04-08",
       "close": "2027-03-11",
-      "url": "https://cfp.ninja/e/conf42-cloud-2027",
-      "added": "2026-09-21"
+      "url": "https://cfp.ninja/e/conf42-iac-2027",
+      "added": "2026-12-07"
     },
     {
       "id": "cloudland-2027",
@@ -2045,6 +1757,35 @@
       "close": "2027-03-17",
       "url": "https://sessionize.com/cloudland-2027",
       "added": "2026-11-16"
+    },
+    {
+      "id": "platformday-sf-2027-q2",
+      "name": "PLATFORMday San Francisco 2027 Q2",
+      "topics": [
+        "cn",
+        "dev"
+      ],
+      "city": "San Francisco",
+      "country": "United States",
+      "start": "2027-04-15",
+      "end": "2027-04-15",
+      "close": "2027-03-18",
+      "url": "https://cfp.ninja/e/platformday-2027-san-francisco-q2",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "sreday-sf-2027-q2",
+      "name": "SREday San Francisco 2027 Q2",
+      "topics": [
+        "sre"
+      ],
+      "city": "San Francisco",
+      "country": "United States",
+      "start": "2027-04-16",
+      "end": "2027-04-16",
+      "close": "2027-03-19",
+      "url": "https://cfp.ninja/e/sreday-2027-san-francisco-q2",
+      "added": "2026-12-07"
     },
     {
       "id": "agl-amm-japan-2027",
@@ -2092,9 +1833,10 @@
       "added": "2026-11-30"
     },
     {
-      "id": "conf42-golang-2027",
-      "name": "Conf42 Golang 2027",
+      "id": "conf42-agentdlc-2027",
+      "name": "Conf42 Agent DLC 2027",
       "topics": [
+        "ag",
         "dev"
       ],
       "city": "Online",
@@ -2102,8 +1844,8 @@
       "start": "2027-05-13",
       "end": "2027-05-13",
       "close": "2027-04-15",
-      "url": "https://cfp.ninja/e/conf42-golang-2027",
-      "added": "2026-09-21"
+      "url": "https://cfp.ninja/e/conf42-agentdlc-2027",
+      "added": "2026-12-07"
     },
     {
       "id": "platformday-london-2027-q2",
@@ -2137,20 +1879,6 @@
       "added": "2026-09-21"
     },
     {
-      "id": "conf42-llms-2027",
-      "name": "Conf42 Large Language Models 2027",
-      "topics": [
-        "ai"
-      ],
-      "city": "Online",
-      "country": "Online",
-      "start": "2027-06-10",
-      "end": "2027-06-10",
-      "close": "2027-05-13",
-      "url": "https://cfp.ninja/e/conf42-llms-2027",
-      "added": "2026-09-21"
-    },
-    {
       "id": "conf42-featureflags-2027",
       "name": "Conf42 Feature Flags 2027",
       "topics": [
@@ -2180,9 +1908,10 @@
       "added": "2026-11-23"
     },
     {
-      "id": "conf42-remix-2027",
-      "name": "Conf42 Remix 2027",
+      "id": "conf42-supplychain-2027",
+      "name": "Conf42 Software Supply Chain Security 2027",
       "topics": [
+        "oss",
         "dev"
       ],
       "city": "Online",
@@ -2190,22 +1919,23 @@
       "start": "2027-08-19",
       "end": "2027-08-19",
       "close": "2027-07-22",
-      "url": "https://cfp.ninja/e/conf42-remix-2027",
-      "added": "2026-09-21"
+      "url": "https://cfp.ninja/e/conf42-supplychain-2027",
+      "added": "2026-12-07"
     },
     {
-      "id": "conf42-obs-2027",
-      "name": "Conf42 Observability 2027",
+      "id": "conf42-aievals-2027",
+      "name": "Conf42 AI Evals 2027",
       "topics": [
-        "sre"
+        "ai",
+        "ag"
       ],
       "city": "Online",
       "country": "Online",
       "start": "2027-09-09",
       "end": "2027-09-09",
       "close": "2027-08-12",
-      "url": "https://cfp.ninja/e/conf42-obs-2027",
-      "added": "2026-09-21"
+      "url": "https://cfp.ninja/e/conf42-aievals-2027",
+      "added": "2026-12-07"
     },
     {
       "id": "conf42-agents-2027",
@@ -2223,9 +1953,10 @@
       "added": "2026-09-21"
     },
     {
-      "id": "conf42-prompt-2027",
-      "name": "Conf42 Prompt Engineering 2027",
+      "id": "conf42-context-2027",
+      "name": "Conf42 Context Engineering 2027",
       "topics": [
+        "ag",
         "ai"
       ],
       "city": "Online",
@@ -2233,8 +1964,8 @@
       "start": "2027-10-14",
       "end": "2027-10-14",
       "close": "2027-09-16",
-      "url": "https://cfp.ninja/e/conf42-prompt-2027",
-      "added": "2026-09-21"
+      "url": "https://cfp.ninja/e/conf42-context-2027",
+      "added": "2026-12-07"
     },
     {
       "id": "conf42-platform-2027",
@@ -2252,18 +1983,19 @@
       "added": "2026-09-21"
     },
     {
-      "id": "conf42-mlops-2027",
-      "name": "Conf42 MLOps 2027",
+      "id": "conf42-softwaredelivery-2027",
+      "name": "Conf42 Software Delivery 2027",
       "topics": [
-        "ai"
+        "dev",
+        "sre"
       ],
       "city": "Online",
       "country": "Online",
       "start": "2027-12-02",
       "end": "2027-12-02",
       "close": "2027-11-04",
-      "url": "https://cfp.ninja/e/conf42-mlops-2027",
-      "added": "2026-09-28"
+      "url": "https://cfp.ninja/e/conf42-softwaredelivery-2027",
+      "added": "2026-12-07"
     },
     {
       "id": "conf42-ce-2027",
